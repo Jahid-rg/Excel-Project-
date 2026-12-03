@@ -27,6 +27,9 @@ The complete Excel workbook is available in this repository.
 Accounting Student | Aspiring Data Analyst
 
 **Skills:** Microsoft Excel, PostgreSQL, and Data Analysis.
-
+## Tutorial Credit:
+- YouTube Channel: Data Tutorials
+- Video Title: Dynamic Excel Dashboard from Start to End Development | Ecommerce Sales Analysis Dashboard
+- Video Link:  https:https://youtu.be/xHTUP1Dxu-M?si=QLL84tkZ1SCdIwns
 
 

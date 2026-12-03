@@ -12,15 +12,6 @@ This project focuses on analyzing e-commerce sales data using Microsoft Excel. T
 - Data Analysis
 - Data Visualization
 
-## Project Structure
-
-The workbook contains four main worksheets:
-
-1. **Data:** Original sales dataset.
-2. **1DATA:** Prepared and modified dataset.
-3. **WORK:** Data analysis using Pivot Tables and charts.
-4. **DASHBOARD:** Visual representation of sales analysis.
-
 ## Key Analysis Areas
 - Sales Performance Analysis
 - Profit Analysis
@@ -29,12 +20,6 @@ The workbook contains four main worksheets:
 - Customer Segment Analysis
 - Regional Sales Performance
 
-## Objectives
-- Analyze sales and profit performance.
-- Identify important business trends.
-- Understand customer and product performance.
-- Present business insights through an interactive dashboard.
-
 ## Project File
 The complete Excel workbook is available in this repository.
 
@@ -42,5 +27,6 @@ The complete Excel workbook is available in this repository.
 Accounting Student | Aspiring Data Analyst
 
 **Skills:** Microsoft Excel, PostgreSQL, and Data Analysis.
+
 
 

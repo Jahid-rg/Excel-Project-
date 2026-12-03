@@ -1,5 +1,5 @@
-# Excel-Project-
 # E-Commerce Sales Analysis Using Microsoft Excel
+
 
 ## Project Overview
 This project focuses on analyzing e-commerce sales data using Microsoft Excel. The objective is to explore sales performance, profitability, customer segments, and product categories to generate meaningful business insights.
@@ -42,3 +42,5 @@ The complete Excel workbook is available in this repository.
 Accounting Student | Aspiring Data Analyst
 
 **Skills:** Microsoft Excel, PostgreSQL, and Data Analysis.
+
+
